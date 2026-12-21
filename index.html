@@ -3,98 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loopscape — live wallpapers for Mac</title>
-<meta name="description" content="Video wallpapers for your Mac desktop and lock screen. Free, small, and they keep playing after you quit the app.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07090f">
+<title>Loopscape: Free Live Wallpapers for Mac Desktop</title>
+<meta name="description" content="Turn your Mac desktop and lock screen into moving art. 19 live wallpapers, free, keeps playing after you quit. Download Loopscape for macOS 14+.">
+<link rel="canonical" href="https://kics223w1.github.io/test/">
 <link rel="icon" href="img/icon.png">
+<meta property="og:title" content="Loopscape: Free Live Wallpapers for Mac Desktop">
+<meta property="og:description" content="Turn your Mac desktop and lock screen into moving art. 19 live wallpapers, free, keeps playing after you quit. Download Loopscape for macOS 14+.">
+<meta property="og:url" content="https://kics223w1.github.io/test/">
+<meta property="og:image" content="https://kics223w1.github.io/test/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Loopscape free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no payment and no account."}}, {"@type": "Question", "name": "Which Macs does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Macs with macOS 14 or later, both Apple silicon and Intel."}}, {"@type": "Question", "name": "Why does macOS warn me the first time?", "acceptedAnswer": {"@type": "Answer", "text": "This early build is not notarized by Apple yet. Open System Settings, go to Privacy & Security and click Open Anyway."}}, {"@type": "Question", "name": "Does the wallpaper stop when I quit the app?", "acceptedAnswer": {"@type": "Answer", "text": "No. It runs on its own and keeps playing. It never makes a sound."}}, {"@type": "Question", "name": "Does it work on the lock screen?", "acceptedAnswer": {"@type": "Answer", "text": "Setting a wallpaper also sets it on your lock screen. Before macOS 26, macOS asks for your administrator password for this."}}, {"@type": "Question", "name": "Do I need an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, to download videos. The app fetches them in the background and keeps them on your Mac."}}]}</script>
 <style>
-:root{--ink:#0b1430;--muted:#5b6480;--line:#e7eaf3;--soft:#f6f8fd;--blue:#1668e8;--blue-deep:#0d3bb4;--serif:ui-serif,"New York","Iowan Old Style",Georgia,serif}
+:root{--bg:#07090f;--panel:#0f1320;--line:#222a3d;--ink:#f3f5fb;--muted:#a3acc4;--blue:#2f7bff;--serif:ui-serif,"New York","Iowan Old Style",Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#fff;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-a{color:var(--blue);text-decoration:none}
-a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:999px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:600}
-.brand img{width:34px;height:34px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#1b7bff,var(--blue-deep));color:#fff;border-radius:999px;padding:15px 30px;font-weight:600;box-shadow:0 10px 30px -10px rgba(22,104,232,.65);transition:transform .2s}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #7fb0ff;outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,#3d86ff,#1557e0);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 14px 40px -14px rgba(47,123,255,.9);transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn.small{padding:8px 18px;font-size:15px}
-header{text-align:center;padding:64px 0 40px}
-h1{font-family:var(--serif);font-size:clamp(42px,7vw,76px);line-height:1.05;letter-spacing:-.02em;font-weight:700}
-h1 em{font-style:normal;color:var(--blue)}
-.lead{max-width:560px;margin:22px auto 34px;color:var(--muted);font-size:20px}
-.meta{margin-top:14px;font-size:14px;color:var(--muted)}
-.stage{max-width:900px;margin:0 auto}
-.screen{background:#0b0d14;border-radius:22px;padding:11px;box-shadow:0 40px 80px -40px rgba(13,59,180,.45),0 0 0 1px #d8dce8}
-.screen video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px}
-.foot{width:28%;height:12px;margin:0 auto;background:linear-gradient(#e3e6ef,#c8cddb);border-radius:0 0 14px 14px}
+.top .btn{min-height:48px;padding:0 20px;font-size:15px}
+header{text-align:center;padding:40px 0 36px}
+h1{font-family:var(--serif);font-size:clamp(40px,7vw,78px);line-height:1.05;letter-spacing:-.02em;max-width:900px;margin:0 auto}
+.lead{max-width:600px;margin:18px auto 28px;color:var(--muted);font-size:clamp(17px,2.2vw,20px)}
+.risk{margin-top:12px;color:var(--muted);font-size:16px}
+.frame{position:relative;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel);box-shadow:0 60px 120px -60px rgba(47,123,255,.55)}
+.frame video,.frame img{display:block;width:100%;height:auto}
+.frame video{aspect-ratio:16/9;object-fit:cover}
 section{padding:96px 0 0}
-h2{font-family:var(--serif);font-size:clamp(30px,4vw,42px);line-height:1.15;text-align:center;margin-bottom:40px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.shot{border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:var(--soft)}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.shot:hover img{transform:scale(1.05)}
-.card{border:1px solid var(--line);border-radius:20px;padding:28px}
-.card h3{font-family:var(--serif);font-size:21px;margin-bottom:8px}
-.card p{color:var(--muted);font-size:16px}
-.install{background:var(--soft);border-radius:28px;padding:48px 28px;text-align:center}
-.install ol{max-width:520px;margin:0 auto 32px;text-align:left;padding-left:22px}
-.install li{margin-bottom:10px}
-footer{margin-top:96px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+h2{font-family:var(--serif);font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--muted);max-width:560px;margin-bottom:32px}
+.now{position:absolute;left:0;right:0;bottom:0;padding:48px 24px 18px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-family:var(--serif);font-size:clamp(20px,3vw,30px)}
+.now small{display:block;font:600 12px/1.4 -apple-system,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cbd3ea}
+.picks{display:grid;grid-auto-flow:column;grid-auto-columns:176px;gap:12px;overflow-x:auto;padding:16px 2px 12px;scroll-snap-type:x proximity}
+.pick{background:none;border:0;color:var(--muted);font:13px/1.4 inherit;text-align:left;cursor:pointer;scroll-snap-align:start}
+.pick img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:2px solid transparent;margin-bottom:6px}
+.pick[aria-pressed=true]{color:var(--ink)}
+.pick[aria-pressed=true] img{border-color:var(--blue)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.split figcaption{color:var(--muted);margin-top:14px;font-size:16px}
+.split b,.steps b{color:var(--ink)}
+.steps{list-style:none;counter-reset:s;border-top:1px solid var(--line)}
+.steps li{counter-increment:s;display:flex;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:30px;line-height:1.1;color:var(--blue);min-width:24px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;min-height:56px;display:flex;align-items:center;font-weight:600}
+details p{color:var(--muted);padding-bottom:18px;max-width:680px}
+.close{text-align:center;padding-bottom:8px}
+.close .sub{margin:0 auto 28px}
+footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:420px){.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav>
-  <a class="brand" href="#"><img src="img/icon.png" alt="">Loopscape</a>
-  <a class="btn small" href="Loopscape.dmg" download>Download</a>
-</nav>
-<header>
-  <h1>Your Mac,<br><em>in motion.</em></h1>
-  <p class="lead">Beautiful video wallpapers for your desktop and lock screen. Pick one, and it keeps playing, even after you quit the app.</p>
-  <a class="btn" href="Loopscape.dmg" download>Download for Mac</a>
-  <p class="meta">Free · 4.3 MB · macOS 14 or later · Apple silicon and Intel</p>
-</header>
-<div class="stage">
-  <div class="screen"><video src="img/hero.mp4" poster="img/violet-tears.jpg" autoplay muted loop playsinline></video></div>
-  <div class="foot"></div>
+<div class="top">
+  <div class="brand"><img src="img/icon.png" alt="Loopscape app icon" width="36" height="36"><span>Loopscape</span></div>
+  <a class="btn" href="Loopscape.dmg" download>Download free for Mac</a>
 </div>
+<header>
+  <h1>Live wallpapers that bring your Mac to life</h1>
+  <p class="lead">Swap the still picture on your desktop and lock screen for moving art. Pick one of 19 videos and click once.</p>
+  <a class="btn" href="Loopscape.dmg" download>Download free for Mac</a>
+  <p class="risk">Free, no account. macOS 14 or later, 4.3 MB.</p>
+</header>
+<div class="frame">
+  <video id="hero" src="clips/ember-eyes.mp4" poster="posters/ember-eyes.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Ember Eyes wallpaper playing"></video>
+</div>
+<section id="demo">
+  <h2>Watch them move</h2>
+  <p class="sub">These are the real videos in the app. Choose one to play it.</p>
+  <div class="frame">
+    <video id="player" src="clips/ember-eyes.mp4" poster="posters/ember-eyes.jpg" width="960" height="540" muted loop playsinline preload="none"></video>
+    <div class="now"><small id="cat">Anime</small><span id="title">Ember Eyes</span></div>
+  </div>
+  <div class="picks"><button class="pick" type="button" data-clip="ember-eyes" data-title="Ember Eyes" data-cat="Anime" aria-pressed="true"><img src="posters/ember-eyes.jpg" alt="Ember Eyes live wallpaper" width="480" height="270" loading="lazy"><span>Ember Eyes</span></button><button class="pick" type="button" data-clip="porsche-panamera" data-title="Porsche Panamera" data-cat="Cars" aria-pressed="false"><img src="posters/porsche-panamera.jpg" alt="Porsche Panamera live wallpaper" width="480" height="270" loading="lazy"><span>Porsche Panamera</span></button><button class="pick" type="button" data-clip="satoru-gojo" data-title="Satoru Gojo" data-cat="Anime" aria-pressed="false"><img src="posters/satoru-gojo.jpg" alt="Satoru Gojo live wallpaper" width="480" height="270" loading="lazy"><span>Satoru Gojo</span></button><button class="pick" type="button" data-clip="violet-tears" data-title="Violet Tears" data-cat="Anime" aria-pressed="false"><img src="posters/violet-tears.jpg" alt="Violet Tears live wallpaper" width="480" height="270" loading="lazy"><span>Violet Tears</span></button><button class="pick" type="button" data-clip="porsche-911" data-title="Porsche 911" data-cat="Cars" aria-pressed="false"><img src="posters/porsche-911.jpg" alt="Porsche 911 live wallpaper" width="480" height="270" loading="lazy"><span>Porsche 911</span></button><button class="pick" type="button" data-clip="kakashi" data-title="Kakashi" data-cat="Anime" aria-pressed="false"><img src="posters/kakashi.jpg" alt="Kakashi live wallpaper" width="480" height="270" loading="lazy"><span>Kakashi</span></button><button class="pick" type="button" data-clip="madara-uchiha" data-title="Madara Uchiha" data-cat="Anime" aria-pressed="false"><img src="posters/madara-uchiha.jpg" alt="Madara Uchiha live wallpaper" width="480" height="270" loading="lazy"><span>Madara Uchiha</span></button><button class="pick" type="button" data-clip="blue-rain" data-title="Blue Rain" data-cat="Anime" aria-pressed="false"><img src="posters/blue-rain.jpg" alt="Blue Rain live wallpaper" width="480" height="270" loading="lazy"><span>Blue Rain</span></button><button class="pick" type="button" data-clip="killua" data-title="Killua" data-cat="Anime" aria-pressed="false"><img src="posters/killua.jpg" alt="Killua live wallpaper" width="480" height="270" loading="lazy"><span>Killua</span></button><button class="pick" type="button" data-clip="goku" data-title="Goku" data-cat="Anime" aria-pressed="false"><img src="posters/goku.jpg" alt="Goku live wallpaper" width="480" height="270" loading="lazy"><span>Goku</span></button><button class="pick" type="button" data-clip="midnight-gaze" data-title="Midnight Gaze" data-cat="Anime" aria-pressed="false"><img src="posters/midnight-gaze.jpg" alt="Midnight Gaze live wallpaper" width="480" height="270" loading="lazy"><span>Midnight Gaze</span></button><button class="pick" type="button" data-clip="pain" data-title="Pain" data-cat="Anime" aria-pressed="false"><img src="posters/pain.jpg" alt="Pain live wallpaper" width="480" height="270" loading="lazy"><span>Pain</span></button><button class="pick" type="button" data-clip="rain-warrior" data-title="Rain Warrior" data-cat="Anime" aria-pressed="false"><img src="posters/rain-warrior.jpg" alt="Rain Warrior live wallpaper" width="480" height="270" loading="lazy"><span>Rain Warrior</span></button><button class="pick" type="button" data-clip="saitama-vs-doraemon" data-title="Saitama vs Doraemon" data-cat="Anime" aria-pressed="false"><img src="posters/saitama-vs-doraemon.jpg" alt="Saitama vs Doraemon live wallpaper" width="480" height="270" loading="lazy"><span>Saitama vs Doraemon</span></button><button class="pick" type="button" data-clip="edison-vs-tesla" data-title="Edison vs Tesla" data-cat="Anime" aria-pressed="false"><img src="posters/edison-vs-tesla.jpg" alt="Edison vs Tesla live wallpaper" width="480" height="270" loading="lazy"><span>Edison vs Tesla</span></button><button class="pick" type="button" data-clip="porsche-taycan" data-title="Porsche Taycan" data-cat="Cars" aria-pressed="false"><img src="posters/porsche-taycan.jpg" alt="Porsche Taycan live wallpaper" width="480" height="270" loading="lazy"><span>Porsche Taycan</span></button><button class="pick" type="button" data-clip="itachi-vs-gojo" data-title="Itachi vs Gojo" data-cat="Anime" aria-pressed="false"><img src="posters/itachi-vs-gojo.jpg" alt="Itachi vs Gojo live wallpaper" width="480" height="270" loading="lazy"><span>Itachi vs Gojo</span></button><button class="pick" type="button" data-clip="madara-vs-the-rumbling" data-title="Madara vs The Rumbling" data-cat="Anime" aria-pressed="false"><img src="posters/madara-vs-the-rumbling.jpg" alt="Madara vs The Rumbling live wallpaper" width="480" height="270" loading="lazy"><span>Madara vs The Rumbling</span></button><button class="pick" type="button" data-clip="saitama-vs-akaza" data-title="Saitama vs Akaza" data-cat="Anime" aria-pressed="false"><img src="posters/saitama-vs-akaza.jpg" alt="Saitama vs Akaza live wallpaper" width="480" height="270" loading="lazy"><span>Saitama vs Akaza</span></button></div>
+</section>
 <section>
-  <h2>A collection that moves</h2>
-  <div class="grid">
-    <div class="shot"><img src="img/ember-eyes.jpg" alt="Ember Eyes wallpaper" loading="lazy"></div>
-    <div class="shot"><img src="img/porsche-911.jpg" alt="Sports car on a night road" loading="lazy"></div>
-    <div class="shot"><img src="img/rain-warrior.jpg" alt="Rain Warrior wallpaper" loading="lazy"></div>
-    <div class="shot"><img src="img/blue-rain.jpg" alt="Blue Rain wallpaper" loading="lazy"></div>
-    <div class="shot"><img src="img/porsche-taycan.jpg" alt="Car in a tunnel" loading="lazy"></div>
-    <div class="shot"><img src="img/violet-tears.jpg" alt="Violet Tears wallpaper" loading="lazy"></div>
+  <h2>A collection you can find your way around</h2>
+  <p class="sub">Filter by tag, hover to preview, and set any video full screen.</p>
+  <div class="split">
+    <figure><div class="frame"><img src="img/app-explore.jpg" alt="Loopscape collection with search, tag filters and wallpaper cards" width="1600" height="1047" loading="lazy"></div><figcaption><b>Explore.</b> Search, or filter by Anime, Cars, Rain and more.</figcaption></figure>
+    <figure><div class="frame"><img src="img/app-detail.jpg" alt="Ember Eyes preview with the Set Wallpaper button" width="1600" height="1047" loading="lazy"></div><figcaption><b>Preview.</b> See it full size before you set it.</figcaption></figure>
+    <figure><div class="frame"><img src="img/app-car.jpg" alt="Porsche Panamera night drive preview" width="1600" height="1047" loading="lazy"></div><figcaption><b>One button.</b> Set Wallpaper covers desktop and lock screen.</figcaption></figure>
   </div>
 </section>
 <section>
-  <h2>Small app, quiet by design</h2>
-  <div class="grid">
-    <div class="card"><h3>Desktop and lock screen</h3><p>One click sets your video on both. Before macOS 26, the lock screen asks for your administrator password.</p></div>
-    <div class="card"><h3>Always playing</h3><p>The wallpaper runs on its own, so quitting the app leaves it moving. It never plays sound.</p></div>
-    <div class="card"><h3>Light on your disk</h3><p>Videos download when the app needs them, so the installer stays tiny.</p></div>
-  </div>
+  <h2>Moving in three steps</h2>
+  <ol class="steps">
+    <li><div><b>Install.</b> Open the download and drag Loopscape to Applications.</div></li>
+    <li><div><b>Allow it once.</b> macOS will say it can't verify the app. Go to System Settings, Privacy &amp; Security, and click Open Anyway.</div></li>
+    <li><div><b>Set a wallpaper.</b> Pick a video. It keeps playing even after you quit the app, and comes back when you log in.</div></li>
+  </ol>
 </section>
 <section>
-  <div class="install">
-    <h2>Install in a minute</h2>
-    <ol>
-      <li>Open <b>Loopscape.dmg</b> and drag Loopscape to Applications.</li>
-      <li>Open Loopscape. macOS will say it can't verify the app, because this early build isn't notarized by Apple yet. Click <b>Done</b>.</li>
-      <li>Go to <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>.</li>
-    </ol>
-    <a class="btn" href="Loopscape.dmg" download>Download for Mac</a>
-  </div>
+  <h2>Before you download</h2>
+  <details><summary>Is Loopscape free?</summary><p>Yes. There is no payment and no account.</p></details><details><summary>Which Macs does it run on?</summary><p>Macs with macOS 14 or later, both Apple silicon and Intel.</p></details><details><summary>Why does macOS warn me the first time?</summary><p>This early build is not notarized by Apple yet. Open System Settings, go to Privacy &amp; Security and click Open Anyway.</p></details><details><summary>Does the wallpaper stop when I quit the app?</summary><p>No. It runs on its own and keeps playing. It never makes a sound.</p></details><details><summary>Does it work on the lock screen?</summary><p>Setting a wallpaper also sets it on your lock screen. Before macOS 26, macOS asks for your administrator password for this.</p></details><details><summary>Do I need an internet connection?</summary><p>Yes, to download videos. The app fetches them in the background and keeps them on your Mac.</p></details>
+</section>
+<section class="close">
+  <h2>Give your desktop some motion</h2>
+  <p class="sub">19 live wallpapers, free, with no account.</p>
+  <a class="btn" href="Loopscape.dmg" download>Download free for Mac</a>
+  <p class="risk">Delete it from Applications any time.</p>
 </section>
 <footer>
-  Loopscape is a modified version of <a href="https://github.com/thusvill/LiveWallpaperMacOS">LiveWallpaperMacOS</a> by thusvill, licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.<br>
-  Artwork and car brands belong to their owners.
+  Modified from <a href="https://github.com/thusvill/LiveWallpaperMacOS">LiveWallpaperMacOS</a> by thusvill, licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>. Artwork and car brands belong to their owners.
 </footer>
 </div>
+<script>
+const hero = document.getElementById('hero'), player = document.getElementById('player');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (still) { hero.controls = player.controls = true; }
+else {
+  // Only the video on screen plays, and nothing loads before it's needed.
+  const watch = new IntersectionObserver(es => es.forEach(e =>
+    e.isIntersecting ? e.target.play().catch(() => e.target.controls = true) : e.target.pause()), {threshold: .25});
+  watch.observe(hero); watch.observe(player);
+}
+const picks = [...document.querySelectorAll('.pick')];
+picks.forEach(b => b.addEventListener('click', () => {
+  picks.forEach(p => p.setAttribute('aria-pressed', p === b));
+  player.poster = `posters/${b.dataset.clip}.jpg`;
+  player.src = `clips/${b.dataset.clip}.mp4`;
+  player.play().catch(() => player.controls = true);
+  document.getElementById('title').textContent = b.dataset.title;
+  document.getElementById('cat').textContent = b.dataset.cat;
+}));
+</script>
 </body>
 </html>
