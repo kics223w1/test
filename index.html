@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loopscape — live wallpapers for Mac</title>
+<meta name="description" content="Video wallpapers for your Mac desktop and lock screen. Free, small, and they keep playing after you quit the app.">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--ink:#0b1430;--muted:#5b6480;--line:#e7eaf3;--soft:#f6f8fd;--blue:#1668e8;--blue-deep:#0d3bb4;--serif:ui-serif,"New York","Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:var(--blue);text-decoration:none}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:999px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:600}
+.brand img{width:34px;height:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#1b7bff,var(--blue-deep));color:#fff;border-radius:999px;padding:15px 30px;font-weight:600;box-shadow:0 10px 30px -10px rgba(22,104,232,.65);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.small{padding:8px 18px;font-size:15px}
+header{text-align:center;padding:64px 0 40px}
+h1{font-family:var(--serif);font-size:clamp(42px,7vw,76px);line-height:1.05;letter-spacing:-.02em;font-weight:700}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{max-width:560px;margin:22px auto 34px;color:var(--muted);font-size:20px}
+.meta{margin-top:14px;font-size:14px;color:var(--muted)}
+.stage{max-width:900px;margin:0 auto}
+.screen{background:#0b0d14;border-radius:22px;padding:11px;box-shadow:0 40px 80px -40px rgba(13,59,180,.45),0 0 0 1px #d8dce8}
+.screen video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px}
+.foot{width:28%;height:12px;margin:0 auto;background:linear-gradient(#e3e6ef,#c8cddb);border-radius:0 0 14px 14px}
+section{padding:96px 0 0}
+h2{font-family:var(--serif);font-size:clamp(30px,4vw,42px);line-height:1.15;text-align:center;margin-bottom:40px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.shot{border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:var(--soft)}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.shot:hover img{transform:scale(1.05)}
+.card{border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{font-family:var(--serif);font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.install{background:var(--soft);border-radius:28px;padding:48px 28px;text-align:center}
+.install ol{max-width:520px;margin:0 auto 32px;text-align:left;padding-left:22px}
+.install li{margin-bottom:10px}
+footer{margin-top:96px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#"><img src="img/icon.png" alt="">Loopscape</a>
+  <a class="btn small" href="Loopscape.dmg" download>Download</a>
+</nav>
+<header>
+  <h1>Your Mac,<br><em>in motion.</em></h1>
+  <p class="lead">Beautiful video wallpapers for your desktop and lock screen. Pick one, and it keeps playing, even after you quit the app.</p>
+  <a class="btn" href="Loopscape.dmg" download>Download for Mac</a>
+  <p class="meta">Free · 4.3 MB · macOS 14 or later · Apple silicon and Intel</p>
+</header>
+<div class="stage">
+  <div class="screen"><video src="img/hero.mp4" poster="img/violet-tears.jpg" autoplay muted loop playsinline></video></div>
+  <div class="foot"></div>
+</div>
+<section>
+  <h2>A collection that moves</h2>
+  <div class="grid">
+    <div class="shot"><img src="img/ember-eyes.jpg" alt="Ember Eyes wallpaper" loading="lazy"></div>
+    <div class="shot"><img src="img/porsche-911.jpg" alt="Sports car on a night road" loading="lazy"></div>
+    <div class="shot"><img src="img/rain-warrior.jpg" alt="Rain Warrior wallpaper" loading="lazy"></div>
+    <div class="shot"><img src="img/blue-rain.jpg" alt="Blue Rain wallpaper" loading="lazy"></div>
+    <div class="shot"><img src="img/porsche-taycan.jpg" alt="Car in a tunnel" loading="lazy"></div>
+    <div class="shot"><img src="img/violet-tears.jpg" alt="Violet Tears wallpaper" loading="lazy"></div>
+  </div>
+</section>
+<section>
+  <h2>Small app, quiet by design</h2>
+  <div class="grid">
+    <div class="card"><h3>Desktop and lock screen</h3><p>One click sets your video on both. Before macOS 26, the lock screen asks for your administrator password.</p></div>
+    <div class="card"><h3>Always playing</h3><p>The wallpaper runs on its own, so quitting the app leaves it moving. It never plays sound.</p></div>
+    <div class="card"><h3>Light on your disk</h3><p>Videos download when the app needs them, so the installer stays tiny.</p></div>
+  </div>
+</section>
+<section>
+  <div class="install">
+    <h2>Install in a minute</h2>
+    <ol>
+      <li>Open <b>Loopscape.dmg</b> and drag Loopscape to Applications.</li>
+      <li>Open Loopscape. macOS will say it can't verify the app, because this early build isn't notarized by Apple yet. Click <b>Done</b>.</li>
+      <li>Go to <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>.</li>
+    </ol>
+    <a class="btn" href="Loopscape.dmg" download>Download for Mac</a>
+  </div>
+</section>
+<footer>
+  Loopscape is a modified version of <a href="https://github.com/thusvill/LiveWallpaperMacOS">LiveWallpaperMacOS</a> by thusvill, licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.<br>
+  Artwork and car brands belong to their owners.
+</footer>
+</div>
+</body>
+</html>
